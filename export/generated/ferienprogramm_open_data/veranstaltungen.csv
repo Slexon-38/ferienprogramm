@@ -1,0 +1,63 @@
+﻿public_id;event_id;title;category;start_date;end_date;start_time;end_time;location;min_age;max_age;capacity;price
+FERIEN-8f217ed5de3619aa;EVT-0001;Woche voller Tagesfahrten;Sonstiges;2026-10-05;2026-10-09;09:00;16:00;Abfahrt: Skatehalle Wiesbaden,  Murnaustraße 2, 65189 Wiesbaden;6;10;29;85.0
+FERIEN-ca42d7fb90ac5590;EVT-0002;Tagesfahrt: Tierpark Rheinböllen;Natur & Tiere;2026-10-05;2026-10-05;09:00;16:00;Abfahrt: Skatehalle Wiesbaden,  Murnaustraße 2, 65189 Wiesbaden;6;12;14;17.0
+FERIEN-d779155c2c4e0064;EVT-0003;Tagesfahrt: UBZ bzw. Krumm und Schepp;Sonstiges;2026-10-06;2026-10-06;08:15;15:00;Abfahrt: Skatehalle Wiesbaden,  Murnaustraße 2, 65189 Wiesbaden;6;11;14;17.0
+FERIEN-efb310571898d045;EVT-0004;Tagesfahrt: Freilichtmuseum Bad Sobernheim;Sonstiges;2026-10-07;2026-10-07;09:00;16:15;Abfahrt: Skatehalle Wiesbaden,  Murnaustraße 2, 65189 Wiesbaden;6;10;14;17.0
+FERIEN-b7635dff0bca09aa;EVT-0005;Tagesfahrt: Mathematikum;Technik & Medien;2026-10-08;2026-10-08;08:45;15:00;Abfahrt: Skatehalle Wiesbaden,  Murnaustraße 2, 65189 Wiesbaden;6;10;14;17.0
+FERIEN-33c1547df53c594b;EVT-0006;Tagesfahrt: Senkenberg Museum FfM;Sonstiges;2026-10-09;2026-10-09;09:15;14:00;Abfahrt: Skatehalle Wiesbaden,  Murnaustraße 2, 65189 Wiesbaden;6;10;14;17.0
+FERIEN-20ff617e6a8d5e74;EVT-0007;Woche voller Tagesfahrten;Sonstiges;2026-10-12;2026-10-16;09:00;16:00;Abfahrt: Skatehalle Wiesbaden,  Murnaustraße 2, 65189 Wiesbaden;6;10;29;85.0
+FERIEN-c587ce353df44763;EVT-0008;Tagesfahrt: Grüne Schule bzw. Krumm und Schepp (Ü11);Sonstiges;2026-10-12;2026-10-12;08:45;14:00;Abfahrt: Skatehalle Wiesbaden,  Murnaustraße 2, 65189 Wiesbaden;11;16;14;17.0
+FERIEN-417df3ffcbf12044;EVT-0009;Tagesfahrt: Chemikum Marburg;Sonstiges;2026-10-13;2026-10-13;09:00;15:00;Abfahrt: Skatehalle Wiesbaden,  Murnaustraße 2, 65189 Wiesbaden;11;16;14;17.0
+FERIEN-681a176bbb07efb1;EVT-0010;Tagesfahrt: Städtetrip Koblenz;Sonstiges;2026-10-14;2026-10-14;08:45;15:30;Abfahrt: Skatehalle Wiesbaden,  Murnaustraße 2, 65189 Wiesbaden;11;16;14;17.0
+FERIEN-15448fe21c62064d;EVT-0011;Tagesfahrt: KletterBar Frankfurt + MTZ;Sonstiges;2026-10-15;2026-10-15;09:00;15:00;Abfahrt: Skatehalle Wiesbaden,  Murnaustraße 2, 65189 Wiesbaden;11;16;14;17.0
+FERIEN-2ec86758a6f056f2;EVT-0012;Tagesfahrt: Technik Museum Sinsheim;Technik & Medien;2026-10-16;2026-10-16;08:15;15:30;Abfahrt: Skatehalle Wiesbaden,  Murnaustraße 2, 65189 Wiesbaden;10;16;14;19.0
+FERIEN-6c6906947c49d9f7;EVT-0013;Wand, Wasser, Spaß (WSV);Sonstiges;2026-10-05;2026-10-09;09:00;15:30;WSV Schierstein, Christian-Bücher-Straße 18, 65201 Wiesbaden;9;12;25;80.0
+FERIEN-e3de0097383e8a2c;EVT-0014;Wand, Wasser, Spaß (WSV);Sonstiges;2026-10-12;2026-10-16;09:00;15:30;WSV Schierstein, Christian-Bücher-Straße 18, 65201 Wiesbaden;9;12;25;80.0
+FERIEN-8e8d0026b2dbe23f;EVT-0015;Hobby-Horsing;Sport & Bewegung;2026-10-12;2026-10-16;08:30;14:30;Sporthalle über uns;8;12;20;85.0
+FERIEN-8bd173c554d85aef;EVT-0016;Parkour Stang;Sport & Bewegung;2026-10-05;2026-10-09;10:00;14:00;Neue Sporthalle Wettinerstr., Balthasar-Neumann-Str. 1A;11;14;20;80.0
+FERIEN-da907676347f79fc;EVT-0017;Skateboarden (Kinder);Sport & Bewegung;2026-10-05;2026-10-09;09:30;14:30;Balthasar-Neumann-Str. 1A;7;10;15;85.0
+FERIEN-13a6ff515489b21f;EVT-0018;Skateboarden (Jugend);Sport & Bewegung;2026-10-12;2026-10-16;09:30;14:30;Skatehalle Wiesbaden, Murnaustraße 2, 65189 Wiesbaden;10;14;15;85.0
+FERIEN-2746a87898cf6e33;EVT-0019;Schwimmen Anfänger I ohne Seepferdchen (Krollmann);Sport & Bewegung;2026-10-05;2026-10-09;09:00;09:45;Kleinfeldchen;6;10;12;35.0
+FERIEN-fd8810856cb1a159;EVT-0020;Schwimmen Anfänger II ohne Seepferdchen (Krollmann);Sport & Bewegung;2026-10-05;2026-10-09;10:00;10:45;Kleinfeldchen;6;10;12;35.0
+FERIEN-de5c6e6f65aaf2e9;EVT-0021;Schwimmen Anfänger IIII (Krollmann) mit Seepferdchen;Sport & Bewegung;2026-10-05;2026-10-09;11:00;11:45;Kleinfeldchen;6;10;12;35.0
+FERIEN-e78d3dd96f97bd6b;EVT-0022;Schwimmen Krollmann Fortgeschrittene Bronze;Sport & Bewegung;2026-10-05;2026-10-09;12:00;12:45;Kleinfeldchen;8;12;12;35.0
+FERIEN-1398d3c273a1717a;EVT-0023;Schwimmen Anfänger I ohne Seepferdchen (Krollmann);Sport & Bewegung;2026-10-12;2026-10-16;09:00;09:45;Kleinfeldchen;6;10;12;35.0
+FERIEN-143da9af63cf8314;EVT-0024;Schwimmen Anfänger III ohne Seepferdchen (Krollmann);Sport & Bewegung;2026-10-12;2026-10-16;10:00;10:45;Kleinfeldchen;10;14;12;35.0
+FERIEN-d2a6bd744560cd54;EVT-0025;Schwimmen Anfänger IIII (Krollmann) mit Seepferdchen;Sport & Bewegung;2026-10-12;2026-10-16;11:00;11:45;Kleinfeldchen;6;10;12;35.0
+FERIEN-b9e20a1fd924375d;EVT-0026;Schwimmen Krollmann Fortgeschrittene Silber/Gold;Sport & Bewegung;2026-10-12;2026-10-16;12:00;12:45;Kleinfeldchen;8;14;12;35.0
+FERIEN-c0a5b0ebab822ef6;EVT-0027;Fahrrad kennen und fahren lernen  (Richter);Sport & Bewegung;2026-10-05;2026-10-09;09:00;15:00;IGS Kastellstraße, Kastellstraße 11, 65183 Wiesbaden;7;10;12;75.0
+FERIEN-19e8f1fad7121a93;EVT-0028;Starke Mädchen - Sport, Zyklus und Selbstvertrauen;Sonstiges;2026-10-12;2026-10-16;09:00;14:30;Neue Wettiner Halle (+ HSP) oder Halle TV Waldstraße (+ Sportplatz Rheinhöhe);10;14;12;85.0
+FERIEN-f8fa87b7d8befd2d;EVT-0029;Trampolin Vid;Sport & Bewegung;2026-10-05;2026-10-09;09:00;15:00;Neue Sporthalle der Kaufmännischen Berufsschulen, Brunhildenstraße 57;8;11;15;85.0
+FERIEN-f63cf08cad4a20ef;EVT-0030;Zirkusworkshop;Kreativität & Kunst;2026-10-12;2026-10-16;09:00;14:00;Sporthalle Klarenthal, Geschwister-Scholl-Straße 10, 65197 Wiesbaden;6;14;15;80.0
+FERIEN-00859c4700c5fa58;EVT-0031;Volleyball Pfeiffer;Sport & Bewegung;2026-10-05;2026-10-09;09:00;15:00;Halle 2.Ring, Konrad-Adenauer-Ring 45, 65187 Wiesbaden;10;14;24;75.0
+FERIEN-c82a2e9c8e64f14d;EVT-0032;Tischtennis Biebrich;Sport & Bewegung;2026-10-12;2026-10-16;09:00;14:30;Sporthalle Otto-Stückrath Schule,  Albert-Schweitzer-Allee 40, 65203 Wiesbaden;7;9;14;80.0
+FERIEN-3f7dad9b3910f063;EVT-0033;Bouldern im Studio Bloc Wiesbaden;Sport & Bewegung;2026-10-05;2026-10-09;09:00;14:00;Studio Bloc, Holzstraße 11, 65197 Wiesbaden;6;10;21;85.0
+FERIEN-943654516b92366a;EVT-0034;Bouldern im Studio Bloc Wiesbaden;Sport & Bewegung;2026-10-12;2026-10-16;09:00;14:00;Studio Bloc, Holzstraße 11, 65197 Wiesbaden;6;10;21;85.0
+FERIEN-34dcedad9d437111;EVT-0035;Klettern (Nordwand) 15 Kids;Sport & Bewegung;2026-10-05;2026-10-09;09:00;15:00;Wiesbadener Nordwand, Hagenauer Str. 49, 65203 Wiesbaden;7;11;15;90.0
+FERIEN-18e82d80783537af;EVT-0036;Klettern (Nordwand) 15 Kids;Sport & Bewegung;2026-10-12;2026-10-16;09:00;15:00;Wiesbadener Nordwand, Hagenauer Str. 49, 65203 Wiesbaden;7;11;15;90.0
+FERIEN-2f5f0ee4b2bfd7f9;EVT-0037;Pferdefreizeit (24 Kinder);Sport & Bewegung;2026-10-05;2026-10-09;09:00;16:00;Hessler Hof,  Unterer Zwerchweg 80 55252 Mainz-Kastel;6;10;24;180.0
+FERIEN-5497ca26d65234d1;EVT-0038;Pferdefreizeit (24 Kinder);Sport & Bewegung;2026-10-12;2026-10-16;09:00;16:00;Hessler Hof,  Unterer Zwerchweg 80 55252 Mainz-Kastel;6;10;24;180.0
+FERIEN-474b6764b74edca4;EVT-0039;Programmieren lernen für Anfänger*innen (Jugend);Technik & Medien;2026-10-05;2026-10-09;09:00;15:00;Seibert Stiftung, Luisenstraße 37-39, 65185 Wiesbaden;10;15;14;75.0
+FERIEN-79bfed7fb8037d47;EVT-0040;Medienwerkstatt: Bild und Film trifft Musik (Maier);Technik & Medien;2026-10-12;2026-10-16;09:00;14:00;Campus Klarenthal, Am Kloster Klarenthal 7A, 65195 Wiesbaden;10;14;15;90.0
+FERIEN-15423187bd7102d2;EVT-0041;Musik für Klanggeschichten und Multi-Media Projekte erfinden (Maier);Sonstiges;2026-10-12;2026-10-16;09:00;14:00;Campus Klarenthal, Am Kloster Klarenthal 7A, 65195 Wiesbaden;10;14;12;90.0
+FERIEN-9eed595c71987fde;EVT-0042;Biberbau;Natur & Tiere;2026-10-05;2026-10-09;09:00;15:00;Biberbau Wiesbaden, Sauerwiesweg 4, 65187 Wiesbaden;6;12;20;85.0
+FERIEN-3d13d8c159fbcffe;EVT-0043;Bau dir deinen eigenen Drachen;Kreativität & Kunst;2026-10-05;2026-10-09;09:00;16:00;Schloß Freudenberg,  Freudenbergstraße 224-226, 65201 Wiesbaden;9;13;15;90.0
+FERIEN-a8bb1d5eeb4e2a8d;EVT-0044;Endlich Draußen - Waldabenteuer (Schloss Freudenberg);Natur & Tiere;2026-10-12;2026-10-16;09:00;16:00;Schloß Freudenberg,  Freudenbergstraße 224-226, 65201 Wiesbaden;7;10;15;90.0
+FERIEN-36156671580bef94;EVT-0045;Fasanerie;Natur & Tiere;2026-10-05;2026-10-09;09:00;15:30;Fasanerie, Wilfried-Ries-Str. 22, 65195 Wiesbaden;7;10;17;90.0
+FERIEN-f04a82bd48ec66ed;EVT-0046;Fasanerie;Natur & Tiere;2026-10-12;2026-10-16;09:00;15:30;Fasanerie, Wilfried-Ries-Str. 22, 65195 Wiesbaden;7;10;17;90.0
+FERIEN-61bda5216aa4abd1;EVT-0047;Fasanerie;Natur & Tiere;2026-10-12;2026-10-16;09:00;15:30;Fasanerie, Wilfried-Ries-Str. 22, 65195 Wiesbaden;7;10;17;90.0
+FERIEN-53b97e1594210c55;EVT-0048;„Theater-Kids I“ - Kleine Geschichten ganz groß;Kreativität & Kunst;2026-10-05;2026-10-09;09:00;15:00;Emma - die Theaterwerkstatt, Blücherstraße 3, 65195 Wiesbaden;6;8;12;90.0
+FERIEN-7826423bd2f0ed04;EVT-0049;"Theaterferien ""In Märchen liegt der Schlüssel""";Kreativität & Kunst;2026-10-12;2026-10-16;09:00;14:00;JUZ Biebrich, Bunsenstraße 6, 65203 Biebrich;8;10;12;90.0
+FERIEN-7f00a22a72d872c4;EVT-0050;Entdeckungstour Museum Wiesbaden;Sonstiges;2026-10-13;2026-10-16;09:00;14:00;Friedrich-Ebert-Allee 2, 65185 Wiesbaden;6;10;15;75.0
+FERIEN-d2010c77f8c0c933;EVT-0051;Schmuck herstellen wie eine Profi-Goldschmiedin (2 Tage);Kreativität & Kunst;2026-10-05;2026-10-06;10:00;15:00;Mädchentreff Wiesbaden e.V., Goebenstr. 16, 65195 Wiesbaden;11;15;8;34.0
+FERIEN-3fdc85520cbdafea;EVT-0052;Graffiti@Streetculture (Moja ohne Ü mit 30€ Std.);Kreativität & Kunst;2026-10-12;2026-10-16;10:00;17:00;Wallufer Platz, Wallufer Str. 2, 65197 Wiesbaden;12;16;10;85.0
+FERIEN-3bf7edb1c656cfe1;EVT-0053;Streetart & Graffiti;Kreativität & Kunst;2026-10-12;2026-10-16;10:00;15:00;Kreativfabrik,  Murnaustraße 2, 65189 Wiesbaden;12;16;10;95.0
+FERIEN-ec52f10319c75ad0;EVT-0054;Herbstgeflüster in der Sternenwiese;Sonstiges;2026-10-05;2026-10-09;09:00;14:00;Sternenwiese, Mühlbergstraße 2, 65191 Wiesbaden;6;11;15;85.0
+FERIEN-a580c7fac9520b65;EVT-0055;Halloween kann kommen (Sternenwiese);Sonstiges;2026-10-12;2026-10-16;09:00;14:00;Sternenwiese, Mühlbergstraße 2, 65191 Wiesbaden;6;11;15;85.0
+FERIEN-bdff78423c167318;EVT-0056;Herbsttiere  (Kumiki);Sonstiges;2026-10-12;2026-10-16;09:00;14:00;KUMIKI - Kunst mit Kindern, Westendstraße 8, 65195 Wiesbaden;6;8;10;80.0
+FERIEN-ed9ce6e41168afb7;EVT-0057;Breakdance;Sport & Bewegung;2026-10-05;2026-10-09;10:00;16:00;über uns, noch offen;10;16;15;90.0
+FERIEN-08a82270455c31ca;EVT-0058;Bauwoche in der Reduit;Sonstiges;2026-10-05;2026-10-09;10:00;16:00;Kinder und Jugendzentrum Reduit, Am Rheinufer, 55252 Mainz-Kastel;7;12;20;50.0
+FERIEN-30d14e9e610d3bc4;EVT-0059;Mini-Wiesbaden ohne Ausgaben;Sonstiges;2026-10-05;2026-10-09;09:30;16:30;Stadtteilzentrum Schelmengraben, Hans-Böckler-Straße 5-7, 65199 Wiesbaden;9;14;60;85.0
+FERIEN-21fe478e2e4c8784;EVT-0060;Kochen und Backen macht Spaß;Kochen & Ernährung;2026-10-05;2026-10-09;09:00;14:00;Evangelische Familienbildung im Dekanat, Schloßpl. 4, 65183 Wiesbaden;7;11;10;90.0
+FERIEN-590449c45354ac2c;EVT-0061;Vegetarisch rund um die Welt;Kochen & Ernährung;2026-10-12;2026-10-16;09:00;14:00;Evangelische Familienbildung im Dekanat, Schloßpl. 4, 65183 Wiesbaden;7;11;10;90.0
+FERIEN-2dc2f706c7a0ea3c;EVT-0062;Selbstbewusst präsentieren mit Power Point (2 Tage);Technik & Medien;2026-10-08;2026-10-09;09:00;14:00;VHS Wiesbaden, Alcide-De-Gasperi-Straße 4, 65197 Wiesbaden;11;15;12;34.0

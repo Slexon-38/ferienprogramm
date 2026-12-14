@@ -1,0 +1,32 @@
+{
+    "title": "Ferienprogramm Wiesbaden – Veranstaltungen",
+    "description": "Strukturierte Veranstaltungsdaten des Ferienprogramms als CSV-Export.",
+    "language": "de",
+    "format": "CSV",
+    "encoding": "UTF-8 mit BOM",
+    "delimiter": ";",
+    "created_at_utc": "2026-12-01T16:32:33+00:00",
+    "source_file": "Kalkulation_Herbst_2026_Beispieldatei.xlsm",
+    "record_count": 62,
+    "column_count": 13,
+    "columns": [
+        "public_id",
+        "event_id",
+        "title",
+        "category",
+        "start_date",
+        "end_date",
+        "start_time",
+        "end_time",
+        "location",
+        "min_age",
+        "max_age",
+        "capacity",
+        "price"
+    ],
+    "identifier": "public_id",
+    "identifier_note": "Die öffentliche ID wird aus der Veranstaltungsnummer und ausgewählten Veranstaltungsmerkmalen berechnet. Bei Änderungen dieser Merkmale kann sich die ID verändern.",
+    "license": null,
+    "publisher": null,
+    "publication_status": "Entwurf – nicht freigegeben"
+}

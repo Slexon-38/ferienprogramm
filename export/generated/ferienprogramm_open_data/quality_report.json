@@ -1,0 +1,19 @@
+{
+    "checked_at_utc": "2026-12-01T16:32:33+00:00",
+    "record_count": 62,
+    "critical_error_count": 0,
+    "warning_count": 0,
+    "errors": [],
+    "warnings": [],
+    "validation_status": "passed",
+    "checks": [
+        "Eindeutige Veranstaltungs-IDs",
+        "Vorhandene Veranstaltungstitel",
+        "Gültige Datumsangaben",
+        "Plausible Uhrzeiten",
+        "Plausible Altersgrenzen",
+        "Positive Teilnehmerkapazität",
+        "Nicht negative Preise",
+        "Vorhandene Veranstaltungsorte"
+    ]
+}
